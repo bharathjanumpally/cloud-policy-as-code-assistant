@@ -1,0 +1,13 @@
+{
+  "resource_changes": [
+    {
+      "address": "azurerm_storage_account.sa",
+      "type": "azurerm_storage_account",
+      "change": {
+        "after": {
+          "allow_blob_public_access": true
+        }
+      }
+    }
+  ]
+}

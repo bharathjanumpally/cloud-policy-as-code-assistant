@@ -1,0 +1,10 @@
+# Example exceptions list (YAML).
+# Load with: conftest test tfplan.json --policy policy --data exceptions/exceptions.yaml
+# Note: this file uses a top-level list to match lib.exceptions expectations.
+
+- rule_id: no_public_object_storage
+  provider: aws
+  resource_type: aws_s3_bucket_public_access_block
+  address: module.logs.aws_s3_bucket_public_access_block.log_archive
+  reason: "Temporary exception for migration; compensating controls in place."
+  expires_on: "2026-02-01"
